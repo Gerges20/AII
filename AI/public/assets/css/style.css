@@ -1,0 +1,17 @@
+/* SERIAL: MGH-PUB-AST-007 */
+
+/* تعريف المتغيرات اللونية الأساسية لعلامة Mugofhug لسهولة استدعائها */
+:root {
+    --mgh-primary: #4338CA;
+    --mgh-primary-hover: #3730A3;
+    --mgh-bg: #F8FAFC;
+    --mgh-surface: #FFFFFF;
+    --mgh-text: #0F172A;
+    --mgh-text-muted: #475569;
+    --mgh-border: rgba(226, 232, 240, 0.9);
+    --mgh-danger: #E11D48;
+    --mgh-success: #10B981;
+    --mgh-warning: #F59E0B;
+}
+
+/* سيتم ربط هذا الملف لاحقاً بصفحات لوحة التحكم للمستخدمين والإدارة */

@@ -1,0 +1,27 @@
+[12-Mar-2026 02:20:48 UTC] PHP Warning:  Undefined variable $e in /home/mugofhug/public_html/AI/core/db.php on line 20
+[12-Mar-2026 02:20:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getMessage() on null in /home/mugofhug/public_html/AI/core/db.php:20
+Stack trace:
+#0 /home/mugofhug/public_html/AI/core/db.php(34): getEnvConfig()
+#1 /home/mugofhug/public_html/AI/core/security.php(4): require_once('/home/mugofhug/...')
+#2 /home/mugofhug/public_html/AI/public/register.php(4): require_once('/home/mugofhug/...')
+#3 {main}
+  thrown in /home/mugofhug/public_html/AI/core/db.php on line 20
+[12-Mar-2026 02:20:49 UTC] PHP Warning:  Undefined variable $e in /home/mugofhug/public_html/AI/core/db.php on line 20
+[12-Mar-2026 02:20:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getMessage() on null in /home/mugofhug/public_html/AI/core/db.php:20
+Stack trace:
+#0 /home/mugofhug/public_html/AI/core/db.php(34): getEnvConfig()
+#1 /home/mugofhug/public_html/AI/core/security.php(4): require_once('/home/mugofhug/...')
+#2 /home/mugofhug/public_html/AI/public/register.php(4): require_once('/home/mugofhug/...')
+#3 {main}
+  thrown in /home/mugofhug/public_html/AI/core/db.php on line 20
+[12-Mar-2026 02:20:50 UTC] PHP Warning:  Undefined variable $e in /home/mugofhug/public_html/AI/core/db.php on line 20
+[12-Mar-2026 02:20:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function getMessage() on null in /home/mugofhug/public_html/AI/core/db.php:20
+Stack trace:
+#0 /home/mugofhug/public_html/AI/core/db.php(34): getEnvConfig()
+#1 /home/mugofhug/public_html/AI/core/security.php(4): require_once('/home/mugofhug/...')
+#2 /home/mugofhug/public_html/AI/public/register.php(4): require_once('/home/mugofhug/...')
+#3 {main}
+  thrown in /home/mugofhug/public_html/AI/core/db.php on line 20
+[12-Mar-2026 02:21:30 UTC] PHP Warning:  file(/home/mugofhug/public_html/AI/core/../.env): Failed to open stream: No such file or directory in /home/mugofhug/public_html/AI/core/db.php on line 24
+[12-Mar-2026 02:21:30 UTC] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/mugofhug/public_html/AI/core/db.php on line 25
+[12-Mar-2026 02:21:30 UTC] DB Connection Failed: SQLSTATE[28000] [1045] Access denied for user 'mugofhug'@'localhost' (using password: NO)
